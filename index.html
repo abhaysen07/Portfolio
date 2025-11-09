@@ -1,0 +1,485 @@
+<!-- ============================ -->
+<!-- Abhishek Kumar — Portfolio & Resume (Documented) -->
+<!-- File: index-doc.html -->
+<!-- Purpose: Full HTML with line-by-line comments explaining structure and purpose -->
+<!-- Note: Keep images in images/ and CSS in css/style.css as referenced below -->
+<!-- ============================ -->
+
+<!DOCTYPE html>
+<!-- Tell the browser this is an HTML5 document -->
+
+<html lang="en">
+<!-- Root element. lang="en" helps search engines and accessibility tools identify content language -->
+
+<head>
+  <!-- HEAD: metadata, title, and links to stylesheets / fonts / icons -->
+  
+  <meta charset="UTF-8">
+  <!-- Character encoding. UTF-8 supports emojis and most characters. Important to set first. -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Make the layout adapt to the device width (mobile-friendly). -->
+
+  <title>Abhishek Kumar - Portfolio & Resume</title>
+  <!-- Title shown in browser tab and used by search engines. -->
+
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Link to external CSS file. Place styles at css/style.css relative to this file. -->
+</head>
+
+<body>
+  <!-- BODY: visible page content starts here -->
+
+  <!-- ============================ -->
+  <!-- HEADER SECTION -->
+  <!-- Purpose: Show name, role, contact links, profile image -->
+  <!-- ============================ -->
+  <header>
+    <!-- Header holds the primary identity block of the page -->
+
+    <h1>👨‍💻 Abhishek Kumar</h1>
+    <!-- Main heading (H1): your name. Include emoji carefully — it's visible but not critical to search engines. -->
+
+    <p>🧑‍🔧 L2 Technical Support Engineer | 📍 Greater Noida</p>
+    <!-- Short line describing current role and location. Keep concise. -->
+
+    <p>
+      <!-- Contact links: phone, email, LinkedIn, GitHub -->
+      <!-- Use 'tel:' and 'mailto:' for convenient click actions on mobile/desktop clients. -->
+      📞 <a href="tel:+918650590984">8650590984</a> |
+      ✉️ <a href="mailto:abhishek.abhishek1996@gmail.com">abhishek.abhishek1996@gmail.com</a> |
+      💼 <a href="https://www.linkedin.com/in/abhishek-kumar-5a757b3b/" target="_blank" rel="noopener">LinkedIn</a> |
+      💻 <a href="https://github.com/abhaysen07" target="_blank" rel="noopener">GitHub</a>
+      <!-- target="_blank" opens links in a new tab; rel="noopener" is a security best practice. -->
+    </p>
+
+    <img src="images/picture.png" alt="Abhishek Kumar Profile Picture" width="150">
+    <!-- Profile image. Use a square image for best results; width controls display size. -->
+    <!-- alt text improves accessibility and shows when image fails to load. -->
+
+    <hr>
+    <!-- Visual separator line between header and the rest of the page. -->
+  </header>
+
+  <!-- ============================ -->
+  <!-- SUMMARY SECTION -->
+  <!-- Purpose: Short professional summary that recruiters read first -->
+  <!-- ============================ -->
+  <section id="summary">
+    <!-- Sections group content semantically. Use id for quick linking/navigation if needed. -->
+
+    <h2>🧭 Professional Summary</h2>
+    <!-- H2 indicates a subsection. Keep headings concise and descriptive. -->
+
+    <p>
+      Technical Support Engineer with 4+ years of experience, including 1.6 years in Admin Support, 
+      across organizations like Tech Mahindra, GlobalLogic, and S&P Global. Proficient in system 
+      troubleshooting, identity & access management (AD, Okta, SailPoint), cloud tools (Intune, O365, Citrix), 
+      and ticketing systems (ServiceNow, Salesforce). Experienced with Python, SQL, Tableau, Flask, and ML tools.
+    </p>
+    <!-- Paragraph explains your core expertise. Keep in first person or neutral — yours is neutral and professional. -->
+  </section>
+
+  <!-- ============================ -->
+  <!-- TECHNICAL SKILLS SECTION -->
+  <!-- Purpose: Quick list of technical competencies (scannable) -->
+  <!-- ============================ -->
+  <section id="skills">
+    <h2>🧰 Technical Skills</h2>
+
+    <ul>
+      <!-- Unordered list of skill categories. Keep each item short and keyword-rich. -->
+      <li>💻 Systems & Networking: Windows, Mac, Ubuntu, Linux, Zscaler, Cisco Jabber, VPN, ControlUp</li>
+      <li>🔐 IAM Tools: Active Directory, Okta, SailPoint, LAPS UI</li>
+      <li>☁️ Cloud & Collaboration: O365, SharePoint, Teams, OneDrive, Citrix</li>
+      <li>🧾 ITSM Tools: ServiceNow, Salesforce, MySQL (ticket routing)</li>
+      <li>📱 Device Management: Microsoft Intune (Endpoint Manager)</li>
+      <li>🧩 Programming: Python, SQL, JavaScript (basic), Bash (basic)</li>
+      <li>📊 Data & ML Tools: Tableau, Flask, Pandas, Scikit-learn, ARIMA, Jupyter Notebook</li>
+      <li>🌐 Web Development: HTML, CSS, Flask (Jinja Templates)</li>
+    </ul>
+  </section>
+
+  <!-- ============================ -->
+  <!-- EXPERIENCE SECTION -->
+  <!-- Purpose: Detailed professional history (ordered newest → oldest) -->
+  <!-- ============================ -->
+  <section id="experience">
+    <h2>💼 Experience</h2>
+
+    <!-- -------------------- -->
+    <!-- Tech Mahindra Article -->
+    <!-- -------------------- -->
+    <article>
+      <!-- Use <article> for independent, self-contained content (each role) -->
+
+      <img src="images/tech_mahindra_logo.jpg" alt="Tech Mahindra logo" class="logo">
+      <!-- Company logo (optional). Class 'logo' can be styled in CSS for size/alignment. -->
+
+      <h3>Tech Mahindra — Technical Support Engineer</h3>
+      <!-- Role + company (headline for the article) -->
+
+      <p>Tech Mahindra · Full-time</p>
+      <!-- Employment type and company formatting -->
+
+      <p>Mar 2024 - Aug 2025 · 1 yr 6 mos</p>
+      <!-- Duration. Use machine-readable dates in additional attributes if needed. -->
+
+      <p>Nsez · Hybrid</p>
+      <!-- Location + work mode (onsite/hybrid/remote) -->
+
+      <p>
+        As an Associate Technical Support Engineer, I provided L1/L2 enterprise IT support ensuring 98% SLA compliance, seamless operations, and proactive incident management across global users. My work spanned ServiceNow ITSM, O365, Azure AD, Intune, and cybersecurity transitions to enhance both service quality and user experience.
+      </p>
+      <!-- Short role summary — keep it to 2–4 lines for scanning. -->
+
+      <h4>Key Highlights:</h4>
+      <!-- Sub-heading for responsibilities / highlights -->
+
+      <ul>
+        <!-- Bullet list of responsibilities and key activities -->
+        <li>Delivered end-to-end incident and request management through ServiceNow, including logging, prioritization, escalation, and RCA documentation.</li>
+        <li>Collaborated with cybersecurity and identity teams to implement Okta MFA and lead the Assurant app-based login transition, enabling secure, app-based user authentication for client environments.</li>
+        <li>Handled change requests related to MFA policies, access provisioning, and authentication updates aligned with IT security standards.</li>
+        <li>Supported enterprise tools including Office 365 (Outlook, Teams, SharePoint, OneDrive), Active Directory, Intune, and Zscaler, resolving system, login, and connectivity issues.</li>
+        <li>Utilized ControlUp for endpoint performance monitoring, latency analysis, and proactive remediation to prevent SLA breaches.</li>
+        <li>Authored and maintained Knowledge Base (KB) articles, SOPs, and process documentation, enabling self-service support and knowledge continuity.</li>
+        <li>Happily assisted users with KB walkthroughs and guided them through incident creation and resolution flows, ensuring a positive and transparent support experience.</li>
+        <li>Partnered with escalation teams for Root Cause Analysis (RCA) and service improvement planning.</li>
+      </ul>
+
+      <h4>Achievements:</h4>
+      <ul>
+        <!-- Achievements / metrics — use numbers where possible (recruiters love measurable impact) -->
+        <li>Maintained &gt;98% SLA adherence across incidents, requests, and changes.</li>
+        <li>Strengthened cybersecurity compliance through successful MFA rollout and mobile app integration.</li>
+        <li>Enhanced user satisfaction through effective documentation, proactive communication, and collaborative resolution.</li>
+      </ul>
+
+      <p><strong>Skills:</strong> Office 365, SailPoint and +11 skills</p>
+      <!-- Short skill summary tied to this role -->
+    </article>
+
+    <!-- -------------------- -->
+    <!-- GlobalLogic Article -->
+    <!-- -------------------- -->
+    <article>
+      <img src="images/globallogic_logo.jpg" alt="GlobalLogic logo" class="logo">
+      <!-- Logo for GlobalLogic -->
+
+      <h3>GlobalLogic — Associate Analyst</h3>
+
+      <p>GlobalLogic · Full-time</p>
+      <p>Oct 2022 - Oct 2023 · 1 yr 1 mo</p>
+      <p>Gurugram, Haryana, India · Hybrid</p>
+
+      <p>
+        Associate Analyst<br>
+        GlobalLogic | 2022 – 2023<br>
+        Client: Google<br>
+        📍 India
+      </p>
+      <!-- Line-breaks (<br>) used to compactly show role metadata inside the paragraph -->
+
+      <p>
+        Worked on AI/ML-based projects for Google focused on improving smart assistants, image/video recognition, and NLP systems.
+      </p>
+
+      <h4>Key Responsibilities & Contributions:</h4>
+      <ul>
+        <li>🗣️ Analyzed voice command data for the Google Assistant – Gemini project using Power Query (PQU).</li>
+        <li>✅ Validated assistant responses and ensured alignment with intent and expected output.</li>
+        <li>📋 Maintained strict compliance with SOPs for each annotation task and QA standards.</li>
+        <li>⚠️ Raised timely escalations for edge cases, unclear input, or tool-related errors.</li>
+        <li>🧠 Collaborated with QA and SME teams to resolve exceptions and maintain consistency.</li>
+        <li>🎥 Worked on Image & Video Classification, annotating 10-second clips to detect movement (humans, birds, insects, etc.).</li>
+        <li>🔍 Applied defined marking schemes to ensure precision in object and motion detection.</li>
+        <li>🏨 Contributed to a Hotel Categorization project, mapping hotel types and generating automated responses for NLP datasets.</li>
+        <li>🧾 Participated in calibration sessions to align quality, reduce bias, and improve annotation consistency.</li>
+        <li>📈 Consistently met accuracy, quality, and turnaround targets in an agile team environment.</li>
+      </ul>
+
+      <p><strong>Skills & Tools:</strong> Power Query (PQU) | Voice Command Testing | Image/Video Annotation | NLP Understanding | SOP Documentation | QA Review | Escalation Management | Google Internal Tools | Agile Collaboration</p>
+      <p><strong>Other:</strong> Search Engine Optimization (SEO), Quantitative Research and +11 skills</p>
+    </article>
+
+    <!-- -------------------- -->
+    <!-- Rubixe Article -->
+    <!-- -------------------- -->
+    <article>
+      <img src="images/rubixe_logo.jpg" alt="Rubixe logo" class="logo">
+
+      <h3>Rubixe — Data Science Intern</h3>
+
+      <p>Rubixe · Internship</p>
+      <p>Aug 2021 - Dec 2021 · 5 mos</p>
+      <p>Bengaluru, Karnataka, India · Remote</p>
+
+      <p>🧠 Machine Learning Portfolio Website using Python Flask<br>
+      Designed and developed a comprehensive Machine Learning Portfolio Website using Python Flask, showcasing multiple end-to-end ML applications tailored for real-world business use cases.</p>
+
+      <h4>Key Features:</h4>
+      <ul>
+        <li>Built dynamic, responsive web interfaces using HTML, CSS, Flask, and Jinja templating to deploy and visualize model outputs interactively.</li>
+        <li>Integrated predictive ML models into the frontend for real-time user interaction and result display.</li>
+      </ul>
+
+      <h4>Deployed ML Applications:</h4>
+      <ul>
+        <li>🫀 Heart Failure Prediction – Logistic Regression-based classifier for cardiac risk detection.</li>
+        <li>🧬 Breast Cancer Diagnosis – Supervised learning models for tumor classification.</li>
+        <li>⚖️ BMI Health Predictor – Rule-based tool to assess health category from user input.</li>
+        <li>🍷 Red Wine Quality Evaluation – Regression model using physicochemical features.</li>
+      </ul>
+
+      <h4>Advanced Models & Analytics:</h4>
+      <ul>
+        <li>📊 Insurance Premium Estimator – Achieved 88% accuracy using Random Forest Regression.</li>
+        <li>🌸 Iris Species Classifier – Reached 93% accuracy via Decision Tree Classification.</li>
+        <li>📈 Stock Market Trend Forecasting – Implemented ARIMA time series model for financial prediction and visualization.</li>
+      </ul>
+
+      <p><strong>Technical Highlights:</strong> Hands-on experience with model development, feature engineering, data preprocessing, and frontend-backend integration. Built and deployed full-stack, data-driven applications demonstrating real-time predictions and user interactivity.</p>
+
+      <p><strong>Rubixe Internship</strong></p>
+      <p>Internship Offer Letter.</p>
+      <p><strong>Skills:</strong> Python (Programming Language), Data Science and +16 skills</p>
+    </article>
+
+    <!-- -------------------- -->
+    <!-- S&P Global Article -->
+    <!-- -------------------- -->
+    <article>
+      <img src="images/spglobal_logo.jpg" alt="S&P Global logo" class="logo">
+
+      <h3>S&P Global — Data Research Analyst</h3>
+
+      <p>S&P Global · Full-time</p>
+      <p>Jan 2020 - Apr 2021 · 1 yr 4 mos</p>
+      <p>Greater Ahmedabad Area</p>
+
+      <p>🧠 Data Research Analyst<br>
+      🏢 S&P Global | 📍 Ahmedabad, India | 📅 Jan 2020 – Apr 2021</p>
+
+      <p>
+        As a Data Research Analyst at S&P Global, I performed in-depth 🌐 trend analysis and 📊 secondary research on global public and private companies to support data-driven client strategies. My role centered on extracting, validating, and ingesting data to maintain internal databases and ensure seamless integration of 📥 third-party data feeds.
+      </p>
+
+      <h4>Key Contributions & Achievements:</h4>
+      <ul>
+        <li>🔎 Leveraged tools like Capital IQ and internal platforms for market intelligence, financial analysis, and operational benchmarking.</li>
+        <li>💻 Automated PDF data extraction using Python, reducing manual processing time.</li>
+        <li>🧠 Built an image classifier using OpenCV to extract data from scanned documents for ML/NLP training.</li>
+        <li>🌐 Created a web scraping solution to extract language-specific content from multilingual websites.</li>
+        <li>🗃️ Designed a system to detect & remove duplicate files from databases—boosting accuracy & efficiency.</li>
+        <li>⚙️ Contributed to Lean & automation initiatives, streamlining operations and eliminating redundant tasks.</li>
+        <li>🧑‍🏫 Took on the role of Query Mentor, resolving workflow-related issues, mentoring new team members, and ensuring consistent delivery across KPIs, SLAs, and quality standards.</li>
+      </ul>
+
+      <p><strong>Skills:</strong> Python 🐍 · SQL 🗃️ · HTML 🌐 · OpenCV 🧠 · Selenium 🕸️ · Data Analysis 📈 · Secondary Research 📚 · Web Scraping 🌍 · Market Research 🏦 · Capital IQ 💹 · CRM Tools 🤝 · Team Mentoring 🧑‍🤝‍🧑 · Automation ⚙️</p>
+      <p><strong>Other:</strong> Document Management, Data Science and +16 skills</p>
+    </article>
+
+    <!-- -------------------- -->
+    <!-- AAGNAA Article -->
+    <!-- -------------------- -->
+    <article>
+      <img src="images/aagnaa_logo.jpg" alt="AAGNAA logo" class="logo">
+
+      <h3>AAGNAA — Machine Learning Intern</h3>
+
+      <p>AAGNAA · Internship</p>
+      <p>Jun 2019 - Aug 2019 · 3 mos</p>
+      <p>Greater Bengaluru Area</p>
+
+      <p>🧪 ML Internship – E-Commerce Fit Recommendation System<br>
+      👔 Project: True Size Fit Predictor</p>
+
+      <p>
+        Researched and analyzed True Size Fit Recommendation algorithms to improve personalized shopping experiences in the e-commerce sector. Developed predictive models that utilized large-scale clothing fit data to recommend the most suitable size for each user.
+      </p>
+
+      <h4>Key Contributions:</h4>
+      <ul>
+        <li>Built robust pipelines for real-time forecasting and data ingestion, mimicking Amazon-scale infrastructure for dynamic updates and high throughput.</li>
+        <li>Implemented recommendation logic using supervised learning techniques and validated results through A/B testing and system evaluation metrics.</li>
+        <li>Gained hands-on exposure across the machine learning lifecycle — from data exploration and feature engineering to model iteration and system optimization.</li>
+      </ul>
+
+      <p><strong>Skills:</strong> Python, Machine Learning, Data Pipelines, A/B Testing</p>
+    </article>
+
+  </section>
+
+  <!-- ============================ -->
+  <!-- PROJECTS SECTION -->
+  <!-- Purpose: Showcase notable projects with short descriptions -->
+  <!-- ============================ -->
+  <section id="projects">
+    <h2>🚀 Projects</h2>
+
+    <article>
+      <h3>🏨 AAMA Residency</h3>
+      <p><strong>🗓️ Duration:</strong> Aug 2025 – Present</p>
+      <p>
+        Developed a fully responsive hotel booking website showcasing modern frontend architecture and UX design principles.
+        Built using HTML5, CSS3, and vanilla JavaScript with semantic markup, ARIA accessibility, and a modular, scalable structure.
+      </p>
+      <p>
+        🎨 Implemented a global design system, real-time date/time integration, and interactive booking flow.
+        Version-controlled via Git/GitHub and deployed using GitHub Pages.
+      </p>
+      <p><strong>🧠 Skills:</strong> HTML5, CSS3, JavaScript, Git, GitHub, Responsive Design</p>
+    </article>
+
+    <article>
+      <h3>🤖 Machine Learning Project Website Using Flask Framework</h3>
+      <p><strong>🗓️ Duration:</strong> Sep 2022 – Sep 2022</p>
+      <p>
+        Created interactive web pages using Flask, HTML, and CSS for model predictions — including Heart Failure, Cancer, BMI, and Red Wine Quality.
+        Integrated Jinja templates and dynamic user input-based model output.
+      </p>
+      <p><strong>🧠 Skills:</strong> Python, Flask, HTML, CSS, ML Model Deployment</p>
+    </article>
+
+    <article>
+      <h3>❤️ Heart Failure Prediction Using Flask Development</h3>
+      <p><strong>🗓️ Duration:</strong> Aug 2022 – Aug 2022 | Associated with Rubixe</p>
+      <p>
+        Built an ML web app using Logistic Regression and Flask for predicting cardiovascular mortality risk based on 12 clinical parameters.
+      </p>
+      <p><strong>🧠 Skills:</strong> Flask, Logistic Regression, Data Analysis</p>
+    </article>
+
+    <article>
+      <h3>💰 Insurance Premium Prediction</h3>
+      <p><strong>🗓️ Duration:</strong> Dec 2021 – Dec 2021 | Associated with Rubixe</p>
+      <p>
+        Developed a Random Forest Regression model to estimate medical insurance premiums using demographic and health data.
+      </p>
+      <p><strong>🧠 Skills:</strong> Python, Random Forest, Data Visualization</p>
+    </article>
+
+    <article>
+      <h3>🍷 Red Wine Quality Prediction</h3>
+      <p><strong>🗓️ Duration:</strong> Dec 2021 – Dec 2021 | Associated with Rubixe</p>
+      <p>
+        Built regression and classification models to predict wine quality based on physicochemical features, achieving 87% accuracy using KNN & SVC-RBF.
+      </p>
+      <p><strong>🧠 Skills:</strong> Python, Scikit-learn, Research & Analytics</p>
+    </article>
+
+    <article>
+      <h3>🎗️ Breast Cancer Prediction</h3>
+      <p><strong>🗓️ Duration:</strong> Oct 2021 – Oct 2021 | Associated with Rubixe</p>
+      <p>
+        Created an ML model with Logistic Regression to classify benign vs malignant tumors using UCI dataset; achieved 92% accuracy.
+      </p>
+      <p><strong>🧠 Skills:</strong> Logistic Regression, Flask, Data Science</p>
+    </article>
+
+    <article>
+      <h3>🧠 ML Models Implementation (Penguin, Advertising, Diabetes Datasets)</h3>
+      <p><strong>🗓️ Duration:</strong> Jul 2021 – Jul 2021 | Associated with Rubixe</p>
+      <p>
+        Built multiple regression and classification models using KNN, Logistic Regression, and Linear Regression to predict species, sales, and diabetes likelihood.
+      </p>
+      <p><strong>🧠 Skills:</strong> Python, Scikit-learn, Quantitative Research</p>
+    </article>
+
+    <article>
+      <h3>📄 Finding The Bold Text from Any PDF</h3>
+      <p><strong>🗓️ Duration:</strong> Mar 2020 – May 2020 | Associated with S&P Global</p>
+      <p>
+        Python + OpenCV automation to extract bold text from PDF documents by detecting font thickness and removing non-bold regions.
+      </p>
+      <p><strong>🧠 Skills:</strong> Python, OpenCV, Automation</p>
+    </article>
+
+    <article>
+      <h3>👁️ Face Recognition System using Computer Vision</h3>
+      <p><strong>🗓️ Duration:</strong> Dec 2017 – Sep 2019 | Associated with Alliance University</p>
+      <p>
+        Implemented LBPH algorithm for real-time facial recognition through webcam. Detected, trained, and identified individuals with confidence scores using OpenCV.
+      </p>
+      <p><strong>🧠 Skills:</strong> Python, OpenCV, LBPH Algorithm</p>
+    </article>
+
+    <article>
+      <h3>😊 Smile Detection using Computer Vision</h3>
+      <p><strong>🗓️ Duration:</strong> Jul 2018 – Sep 2019 | Associated with Alliance University</p>
+      <p>
+        Implemented a smile detection feature using Haar Cascade Classifiers to analyze real-time user expressions.
+      </p>
+      <p><strong>🧠 Skills:</strong> Python, OpenCV, Feature Detection</p>
+    </article>
+
+    <article>
+      <h3>📊 Health Risk Profiling in Indian Population Using BMI Analysis</h3>
+      <p><strong>🗓️ Duration:</strong> Mar 2019 – Mar 2019 | Associated with Alliance University</p>
+      <p>
+        Analyzed BMI data across India using Pandas and Seaborn to identify obesity and malnutrition patterns. Visualized insights for health policy decisions.
+      </p>
+      <p><strong>🧠 Skills:</strong> Python, Pandas, Data Visualization</p>
+    </article>
+
+    <article>
+      <h3>🚗 Gesture Control Car</h3>
+      <p><strong>🗓️ Duration:</strong> Apr 2018 – May 2018 | Associated with Alliance University</p>
+      <p>
+        Built an Arduino-based gesture-controlled robot car using RF modules for motion commands via hand gestures.
+      </p>
+      <p><strong>🧠 Skills:</strong> Arduino, Robotics, Embedded Systems</p>
+    </article>
+
+  </section>
+
+  <!-- ============================ -->
+  <!-- INTERNSHIPS SECTION -->
+  <!-- Purpose: Short list of internships and certificates -->
+  <!-- ============================ -->
+  <section id="internships">
+    <h2>🎓 Internships</h2>
+
+    <ul>
+      <li>🔬 Rubixe – Data Science Intern (Aug 2021 – Dec 2021) | Built ML portfolio using Flask (Heart, Cancer, Stock models)</li>
+      <li>🛍️ AAGNAA – Machine Learning Intern (Jun 2019 – Aug 2019) | Developed e-commerce fit recommendation models</li>
+      <li>📄 Internship Certificate: <img src="images/documents_2.jpg" alt="Internship Certificate" class="inline-img"></li>
+      <!-- Inline image for certificate; class 'inline-img' can be styled for size/spacing in CSS -->
+    </ul>
+  </section>
+
+  <!-- ============================ -->
+  <!-- EDUCATION SECTION -->
+  <!-- Purpose: Academic qualifications -->
+  <!-- ============================ -->
+  <section id="education">
+    <h2>📚 Education</h2>
+
+    <ul>
+      <li>🎓 B.Tech – Computer Science Engineering | Alliance University, Bangalore | 2016–2020</li>
+      <li>📘 Intermediate – Mathematics | PT KCCS ICM, Agra | 2015–2016</li>
+      <li>🏫 High School | Bhartiya Vidyapeeth, Agra | 2011–2012</li>
+    </ul>
+  </section>
+
+  <!-- ============================ -->
+  <!-- FOOTER -->
+  <!-- Purpose: Small print info — DOB, languages, location preference -->
+  <!-- ============================ -->
+  <footer>
+    <hr>
+    <!-- Thin rule to separate footer visually -->
+
+    <p>📅 Date of Birth: 06 February 1997 | 🗣️ Languages: English, Hindi</p>
+    <!-- Personal details (optional) -->
+
+    <p>📍 Location Preference: Open to PAN India</p>
+    <!-- Let recruiters know geographic flexibility -->
+
+    <p>© 2025 Abhishek Kumar</p>
+    <!-- Copyright / year (update annually or generate dynamically with JS if desired) -->
+  </footer>
+
+</body>
+</html>
